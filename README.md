@@ -8,7 +8,7 @@
 > AI-powered kidney stone detection from ultrasound images using Deep Convolutional Neural Networks (CNN)
 >
 > ### 🚀 Featured Project
-**[Kidney Stone Detection App (Live)](https://kidney-stone-detector-4gzsv7kzgfuzbzh7ae9e3k.streamlit.app/)** - A Deep Learning web app built with Python, TensorFlow, and Streamlit.
+[Kidney Stone Detection App (Live)](https://kidney-stone-detector-4gzsv7kzgfuzbzh7ae9e3k.streamlit.app/) - A Deep Learning web app built with Python, TensorFlow, and Streamlit.
 
 ## 📋 Overview
 
